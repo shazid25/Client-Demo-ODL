@@ -1,0 +1,155 @@
+/* Top Banner */
+.top-banner {
+  background-color: var(--color-red);
+  color: white;
+  text-align: center;
+  padding: 8px 16px;
+  font-family: var(--font-impact);
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.strikethrough {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+/* Stats Bar */
+.stats-bar {
+  background-color: var(--color-bg-secondary);
+  border-bottom: 1px solid var(--color-border-light);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  padding: 12px 16px;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  flex-wrap: wrap;
+}
+
+.stats-bar__item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.stats-bar__item strong {
+  color: var(--color-text-primary);
+}
+
+.text-gold { color: #F59E0B; }
+.text-gray { color: #4B5563; }
+.text-green { color: #10B981; }
+
+/* Navbar */
+.navbar {
+  background: white;
+  border-bottom: 1px solid var(--color-border-light);
+  padding: 16px 0;
+  position: relative;
+  z-index: 1000;
+}
+
+.navbar__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo CSS */
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 5px 0;
+}
+
+.navbar__logo {
+  height: 60px;
+  width: auto;
+  display: block;
+}
+
+
+
+/* Links */
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.navbar__link {
+  font-family: var(--font-impact);
+  font-size: 1.25rem;
+  color: var(--color-text-primary);
+  letter-spacing: 1px;
+  transition: color 0.2s;
+}
+
+.navbar__link:hover {
+  color: var(--color-red);
+}
+
+.navbar__hamburger {
+  display: none;
+}
+
+.navbar__cta-mobile {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .stats-bar {
+    gap: 16px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .navbar__hamburger {
+    display: flex;
+  }
+
+  .navbar__links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+    background: white;
+    border-left: 1px solid var(--color-border-light);
+    transition: right 0.3s ease;
+    z-index: 1000;
+  }
+
+  .navbar__links--open {
+    right: 0;
+  }
+
+  .navbar__cta-mobile {
+    display: flex;
+    font-size: 1.25rem;
+  }
+
+  .navbar__overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+  }
+}

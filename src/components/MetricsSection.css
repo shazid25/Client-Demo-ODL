@@ -1,0 +1,78 @@
+.metrics-section {
+  padding: 100px 16px;
+  background-color: var(--color-bg-light);
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-bottom: 60px;
+}
+
+.metric-card {
+  background: white;
+  border: 1px solid var(--color-border-light);
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+.metric-card__label {
+  font-family: var(--font-impact);
+  font-size: 2.5rem;
+  color: var(--color-red);
+  min-width: 80px;
+  line-height: 1;
+}
+
+.metric-card__desc {
+  font-size: 1rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
+/* Golden Rule */
+.metrics-rule {
+  background: white;
+  border: 2px solid var(--color-red);
+  border-radius: 16px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(230, 0, 0, 0.05);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.metrics-rule__icon {
+  color: var(--color-red);
+  margin-bottom: 20px;
+}
+
+.metrics-rule__title {
+  font-family: var(--font-impact);
+  font-size: 2.5rem;
+  color: var(--color-text-primary);
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.metrics-rule__desc {
+  font-size: 1.1rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.metrics-rule__desc:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+}

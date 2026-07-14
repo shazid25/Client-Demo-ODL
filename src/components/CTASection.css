@@ -1,0 +1,95 @@
+.cta-section {
+  background-color: var(--color-bg-primary);
+  padding: 100px 16px;
+}
+
+.payment-info {
+  max-width: 800px;
+  margin: 0 auto 60px;
+  text-align: center;
+  background: white;
+  border: 1px solid var(--color-border-light);
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.payment-info__icon-wrap {
+  width: 64px;
+  height: 64px;
+  background: rgba(230, 0, 0, 0.05);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+  color: var(--color-red);
+}
+
+.payment-info__title {
+  font-family: var(--font-impact);
+  font-size: 3rem;
+  color: var(--color-text-primary);
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.payment-info__desc {
+  font-size: 1.1rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.payment-info__desc strong {
+  color: var(--color-text-primary);
+}
+
+.payment-info__desc:last-child {
+  margin-bottom: 0;
+}
+
+/* CTA Box */
+.cta-card {
+  max-width: 900px;
+  margin: 0 auto;
+  background: var(--color-red);
+  border-radius: 16px;
+  padding: 60px 40px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 20px 50px rgba(230, 0, 0, 0.2);
+}
+
+.cta-card__title {
+  font-family: var(--font-impact);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  color: white;
+  margin-bottom: 20px;
+  line-height: 1;
+  letter-spacing: 1px;
+}
+
+.cta-card__desc {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 40px;
+}
+
+.cta-card__btn {
+  background: white !important;
+  color: var(--color-red) !important;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+.cta-card__btn:hover {
+  background: #f9fafb !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15) !important;
+}
+
+@media (max-width: 768px) {
+  .cta-card {
+    padding: 40px 20px;
+  }
+}

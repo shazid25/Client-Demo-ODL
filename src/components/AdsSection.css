@@ -1,0 +1,76 @@
+.ads-section {
+  background-color: var(--color-bg-primary);
+  padding: 100px 16px;
+  border-top: 1px solid var(--color-border-light);
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.ads-subtitle {
+  font-family: var(--font-impact);
+  font-size: 2rem;
+  color: var(--color-text-primary);
+  margin-bottom: 24px;
+  letter-spacing: 1px;
+}
+
+.ads-examples {
+  margin-bottom: 60px;
+}
+
+.ads-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.ad-card {
+  background: white;
+  border: 1px solid var(--color-border-light);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.ad-card__image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.landing-pages {
+  background: var(--color-bg-light);
+  padding: 40px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border-light);
+}
+
+.landing-links {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.landing-link {
+  color: var(--color-red);
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.landing-link:hover {
+  color: var(--color-orange-hover);
+}
+
+@media (max-width: 768px) {
+  .ads-grid {
+    grid-template-columns: 1fr;
+  }
+}

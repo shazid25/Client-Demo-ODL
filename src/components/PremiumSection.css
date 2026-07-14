@@ -1,0 +1,138 @@
+.premium-section {
+  background-color: var(--color-bg-primary);
+  padding: 100px 16px;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 60px;
+}
+
+.section-badge {
+  display: inline-block;
+  color: var(--color-red);
+  font-family: var(--font-impact);
+  letter-spacing: 2px;
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+}
+
+.section-header__title {
+  font-size: clamp(3rem, 6vw, 4.5rem);
+  color: var(--color-text-primary);
+  margin-bottom: 20px;
+}
+
+.section-header__desc {
+  font-size: 1.1rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+/* Grid */
+.premium-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 60px;
+}
+
+.premium-card {
+  background: white;
+  border: 1px solid var(--color-border-light);
+  border-radius: 12px;
+  padding: 32px 24px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+.premium-card:hover {
+  border-color: rgba(230, 0, 0, 0.3);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.premium-card__icon-wrap {
+  width: 48px;
+  height: 48px;
+  background: rgba(230, 0, 0, 0.05);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  color: var(--color-red);
+}
+
+.premium-card__title {
+  font-family: var(--font-impact);
+  font-size: 2rem;
+  color: var(--color-text-primary);
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+
+.premium-card__desc {
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.premium-card__value {
+  display: inline-block;
+  padding: 6px 16px;
+  background: rgba(230, 0, 0, 0.05);
+  border-radius: 20px;
+  font-size: 0.9rem;
+  color: var(--color-red);
+  font-weight: 600;
+}
+
+/* Total Box */
+.premium-total {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  border: 2px solid var(--color-red);
+  border-radius: 16px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(230, 0, 0, 0.05);
+}
+
+.premium-total__label {
+  font-size: 1.1rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 8px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.premium-total__value {
+  font-family: var(--font-impact);
+  font-size: 6rem;
+  color: var(--color-red);
+  line-height: 1;
+}
+
+@media (max-width: 1024px) {
+  .premium-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .premium-grid {
+    grid-template-columns: 1fr;
+  }
+  .premium-total {
+    padding: 30px 20px;
+  }
+  .premium-total__value {
+    font-size: 4.5rem;
+  }
+}
