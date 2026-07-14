@@ -16,12 +16,7 @@ export default function Footer() {
 
         <div className="footer-bottom">
           <div className="footer-logo">
-            <div className="logo-top">
-              <span className="logo-text">THE LTV GAME</span>
-            </div>
-            <div className="logo-bottom">
-              <span className="logo-presents">PRESENTS</span>
-            </div>
+            <img src="https://theltvgame.com/vert_red.png" alt="The LTV Game" className="footer-logo-img" />
           </div>
           
           <div className="footer-copyright">

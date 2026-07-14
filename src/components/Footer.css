@@ -28,14 +28,10 @@
   margin: 0 auto;
 }
 
-.footer-logo .logo-text {
-  font-size: 20px;
-  color: var(--color-text-primary);
-}
-
-.footer-logo .logo-presents {
-  font-size: 8px;
-  color: var(--color-text-secondary);
+.footer-logo-img {
+  height: 48px;
+  width: auto;
+  display: block;
 }
 
 .footer-copyright {
